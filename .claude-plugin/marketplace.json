@@ -1,0 +1,12 @@
+{
+  "name": "nubri-applyloop",
+  "description": "Tools for applicants to review their own résumés against job postings.",
+  "owner": {"name": "Nubri GmbH"},
+  "plugins": [
+    {
+      "name": "applyloop-resume-review",
+      "source": "./",
+      "description": "Review your résumé for one role with edits grounded in your own experience."
+    }
+  ]
+}

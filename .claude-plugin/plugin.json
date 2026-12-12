@@ -1,0 +1,20 @@
+{
+  "name": "applyloop-resume-review",
+  "description": "Review your r\u00e9sum\u00e9 for one role, find evidence for the requested skills and draft up to three edits you can verify.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nubri GmbH",
+    "url": "https://nubri.co/"
+  },
+  "homepage": "https://www.applyloop.app/mcp-server/",
+  "repository": "https://github.com/masapasa/applyloop-resume-review",
+  "license": "Proprietary",
+  "keywords": [
+    "resume",
+    "job-search",
+    "skills",
+    "applications"
+  ],
+  "privacyPolicyUrl": "https://www.applyloop.app/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}
