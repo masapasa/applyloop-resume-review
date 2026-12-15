@@ -16,6 +16,8 @@ Run the review-resume skill. Paste your résumé without personal contact detail
 - “Find skills I describe in different words and suggest three truthful edits.”
 - “I have not used Snowflake. Which of my SQL examples are still relevant to this role?”
 
+Prefer to start in your browser? [Compare your résumé with a job posting for free](https://www.applyloop.app/match). No account required.
+
 ## How the review works
 
 The ApplyLoop connector measures keyword overlap. The skill then compares those results with evidence in your text. A keyword score cannot predict a hiring decision. This workflow is for applicants reviewing their own materials. It does not evaluate candidates for employers or submit applications.
