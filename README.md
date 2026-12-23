@@ -21,12 +21,6 @@ Paste your résumé without personal contact details. A job search works without
 
 The ApplyLoop connector measures how many requested skills appear in your text. That cannot predict a hiring decision. The plugin is for people reviewing their own materials. It does not evaluate candidates for employers, invent experience, submit applications or contact anyone.
 
-## Install in Claude Code
-
-```
-/plugin install applyloop-resume-review --marketplace masapasa/applyloop-resume-review
-```
-
 ## Data handling
 
 A search sends the job title and place, and your résumé text if you agree to that, to ApplyLoop, operated by Nubri GmbH. A review sends your résumé text and the posting's text or public link; with a link, ApplyLoop fetches that posting. Remove names, contact details, private links and confidential information first. ApplyLoop does not save the résumé text of a search or a review. Your chat provider handles the conversation under its own terms. The plugin does not read local files or change your documents.
