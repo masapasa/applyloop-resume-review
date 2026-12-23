@@ -1,4 +1,4 @@
-# Resume Review & Job Search by ApplyLoop
+# ApplyLoop résumé review
 
 Find open jobs that fit your résumé, then get a short editing plan for the one you want. The plugin searches companies' own job boards, ranks the openings by the skills you show, and helps you review your résumé against a posting. Every suggested edit is linked to an example you supplied.
 

@@ -1,8 +1,7 @@
 {
   "name": "applyloop-resume-review",
-  "displayName": "Resume Review & Job Search by ApplyLoop",
   "description": "Find open jobs that fit your résumé, see which requirements of a posting you already show, and get up to three edits you can verify.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "Nubri GmbH",
     "url": "https://nubri.co/"
